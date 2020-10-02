@@ -1,4 +1,4 @@
-
+![Machine Learning](https://miro.medium.com/max/2400/1*c_fiB-YgbnMl6nntYGBMHQ.jpeg)
 ## **Please Follow Each Step Sequentially.**
 ### 1. [Introduction](https://sauravchaudharysc.github.io/Machine_Learning/)
 ### 2. [Installation](https://github.com/sauravchaudharysc/Machine_Learning/blob/master/2.Installation/README.md)
